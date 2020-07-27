@@ -104,4 +104,30 @@ In my case, as my server is located in a big corpotarive network, I did a previu
 
 Noting that, `/24` makes reference to subnet mask `255.255.255.0`
 
+So, in this case, I will browse at `http://10.0.0.21/zabbix`
+
+Username padrão é “Admin” e Password padrão é “zabbix”.
+
+Default access,
+```
+URL: http://SERVERIP/zabbix
+Username: Admin
+Password: zabbix
+```
+
+
+As soon as you login, you will be asked to check the server settings and configure the database
+
+In my database exemple, it was
+```
+	Database: MYSQL
+	Database host: localhost
+	Port: 0 (default)
+	Database name: zabbix
+	User: admin
+	Password: admin
+```
+
+
+
 
