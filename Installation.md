@@ -9,4 +9,4 @@
 * main/
 * z/
 * zabbix-realease/
-* zabbix-release_5.0-1+bionic_all.deb (selecione sua versão do Linux)
+* zabbix-release_5.0-1+bionic_all.deb (your Linux version)
