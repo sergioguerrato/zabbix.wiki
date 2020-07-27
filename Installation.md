@@ -106,8 +106,6 @@ Noting that, `/24` makes reference to subnet mask `255.255.255.0`
 
 So, in this case, I will browse at `http://10.0.0.21/zabbix`
 
-Username padrão é “Admin” e Password padrão é “zabbix”.
-
 Default access,
 ```
 URL: http://SERVERIP/zabbix
