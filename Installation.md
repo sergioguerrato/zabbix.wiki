@@ -52,10 +52,11 @@ Also can use the follow command to check your database
 
 And 'quit' to leave
 
-`> quit`
+`> quit;`
 
 ### Import MySQL tables
 `$ cd /usr/share/doc/zabbix-server-mysql`
+
 `$ zcat create.sql.gz | mysql –uroot zabbix`
 
 ### Check tables creation
@@ -70,13 +71,16 @@ And 'quit' to leave
 
 In my case, I used PHP 7.0, but if you have any error message, I recommend search for a newest version
 
-### Search 
+To search, use
+
 `$ apt search php`
 
 ### Install Apache 2.0
 `$ apt install apache2 libapache2-mod-php7.0`
 
-### See below my php.ini configuration
+### php.ini
+See below my php.ini configuration
+
 `$ vi /etc/php/7.0/apache2/php.ini`
 ```
 	memory_limit = 128M
