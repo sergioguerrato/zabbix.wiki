@@ -46,7 +46,7 @@
 
 In doing so, we create a database called “zabbix” and create a user “admin” with the password “admin”, granting administrator privileges on the database created
 
-Also can use, the follow command to check your database
+Also can use the follow command to check your database
 
 `> show databases;`
 
@@ -84,4 +84,22 @@ In my case, I used PHP 7.0, but if you have any error message, I recommend searc
 	upload_max_filesize = 2M
 	date.timezone = ‘America/Sao_Paulo’
 ```
+### Install Frontend
+`$ apt-get install zabbix-frontend-php`
+
+### Enable Zabbix boot
+`$ systemctl enable zabbix-server`
+
+### Start Zabbix Server service
+`$ service zabbix-server start`
+
+Now your server is running and we can access by browser! For this, we need to browse http://SERVERIP/zabbix where SERVERIP is the Zabbix server ip.
+
+### To find your server ip use
+`$ ip a s`
+
+In my case, as my server is located in a big corpotarive network, I did a previus configuration to set my ip in 10.0.0.21, because I know it's avaible
+
+![](https://i.imgur.com/VdMZ7XB.png)
+
 
