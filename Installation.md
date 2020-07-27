@@ -50,4 +50,38 @@ Also can use, the follow command to check your database
 
 `> show databases;`
 
+And 'quit' to leave
+
+`> quit`
+
+### Import MySQL tables
+`$ cd /usr/share/doc/zabbix-server-mysql`
+`$ zcat create.sql.gz | mysql –uroot zabbix`
+
+### Check tables creation
+`$ mysql –uroot`
+```
+> use zabbix;
+> show tables;
+```
+
+### Install PHP
+`$ apt-get install php7.0 php7.0-mysql php7.0-bcmath php7.0-gd php7.0-mbstring php7.0-xml php7.0-gettext php7.0-ldap`
+
+In my case, I used PHP 7.0, but if you have any error message, I recommend search for a newest version
+
+### To search, use
+`$ apt search php`
+
+### Install Apache 2.0
+`$ apt install apache2 libapache2-mod-php7.0`
+
+### See below my php.ini configuration
+`$ vi /etc/php/7.0/apache2/php.ini`
+```
+	memory_limit = 128M
+	post_max_size = 8M
+	upload_max_filesize = 2M
+	date.timezone = ‘America/Sao_Paulo’
+```
 
