@@ -1,1 +1,1 @@
-Welcome to the zabbix wiki!
+Welcome to the Zabbix Server wiki!
