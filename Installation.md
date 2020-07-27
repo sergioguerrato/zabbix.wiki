@@ -95,7 +95,8 @@ In my case, I used PHP 7.0, but if you have any error message, I recommend searc
 
 Now your server is running and we can access by browser! For this, we need to browse `http://SERVERIP/zabbix` where `SERVERIP` is the Zabbix server ip.
 
-### To find your server ip use
+### Server ip 
+To find your server ip use
 `$ ip a s`
 
 In my case, as my server is located in a big corpotarive network, I did a previus configuration to set my ip to `10.0.0.21`, because I know it's avaible
@@ -103,6 +104,8 @@ In my case, as my server is located in a big corpotarive network, I did a previu
 ![](https://i.imgur.com/VdMZ7XB.png)
 
 Noting that, `/24` makes reference to subnet mask `255.255.255.0`
+
+### Access
 
 So, in this case, I will browse at `http://10.0.0.21/zabbix`
 
@@ -113,6 +116,7 @@ Username: Admin
 Password: zabbix
 ```
 
+### Settings
 
 As soon as you login, you will be asked to check the server settings and configure the database
 
