@@ -10,3 +10,8 @@
 * z/
 * zabbix-realease/
 * zabbix-release_5.0-1+bionic_all.deb (your Linux version)
+
+### Check your Linux version
+`$ cat /etc/lsb-release`
+
+
