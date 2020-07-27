@@ -70,7 +70,7 @@ And 'quit' to leave
 
 In my case, I used PHP 7.0, but if you have any error message, I recommend search for a newest version
 
-### To search, use
+### Search 
 `$ apt search php`
 
 ### Install Apache 2.0
