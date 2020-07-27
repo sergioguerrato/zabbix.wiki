@@ -130,7 +130,8 @@ In my database exemple, it was
 
 After the settings was finished, your Zabbix Server is ready and you can login again to make the host and templates configurations!
 
-### If server have problems to run, check if all settings are correct, using the command
+### Problems
+If server have problems to run, check if all settings are correct, using the command
 
 `$ vim /etc/zabbix/zabbix_server.conf`
 
