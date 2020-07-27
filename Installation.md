@@ -32,20 +32,20 @@
 ### Create MySQL database
 `$ mysql –uroot –p (Default password is null)`
 
-`> CREATE DATABASE zabbix CHARACTER SET utf8 COLLATE utf8_bin;`
+`CREATE DATABASE zabbix CHARACTER SET utf8 COLLATE utf8_bin;`
 
-`> CREATE USER admin@localhost`
+`CREATE USER admin@localhost`
 
-`> grant all privileges on zabbix.* to admin@localhost \`
+`grant all privileges on zabbix.* to admin@localhost \`
 
-`> identified by 'admin';`
+`identified by 'admin';`
 
-`> FLUSH PRIVILEGES;`
+`FLUSH PRIVILEGES;`
 
 In doing so, we create a database called “zabbix” and create a user “admin” with the password “admin”, granting administrator privileges on the database created
 
 Also can use, the follow command to check your database
 
-`> show databases;`
+`show databases;`
 
 
