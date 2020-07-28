@@ -3,7 +3,7 @@
 
 Zabbix server is the central component for collecting and storing agents data for analysis.
 
-In this documentation, you will be learning to configure Zabbix server, since installation until the creation of hosts and templates. In my exemple, I'll use a FortiGate 100F device. 
+In this documentation, you will be learning to configure Zabbix server, since installation until the creation of hosts and templates. In my exemple, I will use a FortiGate 100F device. 
 
 Also, an alternative way of handling collected data will be shown. Using Grafana app, we will create completest and didatic dashboards than the avaible in the Zabbix.
 
