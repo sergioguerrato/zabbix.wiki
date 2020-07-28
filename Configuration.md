@@ -70,4 +70,16 @@ Now you can finish the template creation hitting `add` button
 
 And finally, time to create our host. To do it, go to `Configurations -> Hosts -> Create Host`
 
-Name your host different of template name. Atrach our FortiGates group on it and by default ip `127.0.0.1` is set for "Agent Interfaces". Remove this ip and in the `INTERFACES SNMP` you must set your device ip with default port 161
+Name your host different of template name. Atrach our FortiGates group on it and by default ip `127.0.0.1` is set for "Agent Interfaces". Remove this ip and in the `INTERFACES SNMP` you must set your device ip with default port 161.
+
+In templates tab you must atrach our previously created template.
+
+Then you can hit `add`to create your new host!
+
+With all these settings in place, we can access `Settings -> Hosts` tab and then it should appear that way
+
+![](https://i.imgur.com/Rpt0T4l.png)
+
+If the SNMP button is red, it is probably due to some wrong setting in FortiGate, which is not communicating correctly.
+
+Now, if a few minutes pass and your host's button doesn't light up, neither green nor red. There must be some flaw in the configuration of Zabbix, that is not recognizing the `items` to be collected.
