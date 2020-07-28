@@ -9,9 +9,14 @@
      * [Server Network Config.](https://github.com/sergioguerrato/zabbix/wiki/Installation#server-ip)
      * [Server Access](https://github.com/sergioguerrato/zabbix/wiki/Installation#access)
      * [Troubles](https://github.com/sergioguerrato/zabbix/wiki/Installation#troubles)
-3. [Configurations](https://github.com/sergioguerrato/zabbix/wiki/Configurations)
-     * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Hosts)
-     * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Templates)
+3. [Configurations](https://github.com/sergioguerrato/zabbix/wiki/Configuration)
+     * [SNMP](https://github.com/sergioguerrato/zabbix/wiki/Configuration#snmp)
+     * [FortiGate Configutation](https://github.com/sergioguerrato/zabbix/wiki/Configuration#fortigate-configuration)
+     * [Zabbix Configuration](https://github.com/sergioguerrato/zabbix/wiki/Configuration#zabbix-configuration)
+       * [Groups](https://github.com/sergioguerrato/zabbix/wiki/Configuration#group)
+       * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configuration#template)
+       * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configuration#hosts) 
+     * [Troubles](https://github.com/sergioguerrato/zabbix/wiki/Configuration#troubles)
  
 ##### You can also check the documentation in [portuguese](https://github.com/sergioguerrato/zabbix/wiki/Inicial)!
 >##### Pode também acessar a documentação em português!
