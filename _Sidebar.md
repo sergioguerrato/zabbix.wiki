@@ -1,6 +1,3 @@
-### ALSO YOU CAN CHECK THE DOCUMENTATION IN PORTUGUESE!
->PODE TAMBÉM ACESSAR A DOCUMENTAÇÃO EM PORTUGUÊS!
-
 ## Table of contents
 1. [Overview (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Overview) | [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Geral)
 2. [Installation (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Installation) | [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o-(pt-br))
@@ -16,4 +13,6 @@
      * [Hosts (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Hosts) | (pt-br)
      * [Templates (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Templates) | (pt-br)
  
+### ALSO YOU CAN CHECK THE DOCUMENTATION IN PORTUGUESE!
+>PODE TAMBÉM ACESSAR A DOCUMENTAÇÃO EM PORTUGUÊS!
  
