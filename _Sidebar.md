@@ -13,6 +13,6 @@
      * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Hosts)
      * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Templates)
  
-### [ALSO YOU CAN CHECK THE DOCUMENTATION IN PORTUGUESE!](https://github.com/sergioguerrato/zabbix/wiki/Inicial)
->PODE TAMBÉM ACESSAR A DOCUMENTAÇÃO EM PORTUGUÊS!
+##### You can also check the documentation in [portuguese](https://github.com/sergioguerrato/zabbix/wiki/Inicial)!
+>Pode também acessar a documentação em português!
  
