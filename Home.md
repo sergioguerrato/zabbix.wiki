@@ -1,9 +1,8 @@
 # Welcome to the Zabbix Server wiki!
 
-# Check the documentation below to install and configure Zabbix Server. Any trouble send me messages in my GH profile!!
+## Check the documentation below to install and configure Zabbix Server. Any trouble send me messages in my GH profile!!
 
-### ALSO YOU CAN CHECK THE DOCUMENTATION IN PORTUGUESE!
->PODE TAMBÉM ACESSAR A DOCUMENTAÇÃO EM PORTUGUÊS!
+##### You can also check the documentation in [portuguese](https://github.com/sergioguerrato/zabbix/wiki/Inicial)!
 
 ## Table of contents
 1. [Overview (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Overview) | [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Geral)
