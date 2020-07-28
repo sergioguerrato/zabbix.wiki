@@ -14,5 +14,5 @@
      * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Templates)
  
 ##### You can also check the documentation in [portuguese](https://github.com/sergioguerrato/zabbix/wiki/Inicial)!
->Pode também acessar a documentação em português!
+>##### Pode também acessar a documentação em português!
  
