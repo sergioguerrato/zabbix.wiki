@@ -8,7 +8,7 @@
      * [Install PHP/Apache 2.0](https://github.com/sergioguerrato/zabbix/wiki/Installation#install-php)
      * [Server Network Config.](https://github.com/sergioguerrato/zabbix/wiki/Installation#server-ip)
      * [Server Access](https://github.com/sergioguerrato/zabbix/wiki/Installation#access)
-     * [Problems](https://github.com/sergioguerrato/zabbix/wiki/Installation#problems)
+     * [Troubles](https://github.com/sergioguerrato/zabbix/wiki/Installation#troubles)
 3. [Configurations](https://github.com/sergioguerrato/zabbix/wiki/Configurations)
      * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Hosts)
      * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Templates)
