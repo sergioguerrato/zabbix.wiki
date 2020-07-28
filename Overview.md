@@ -1,7 +1,16 @@
 # Zabbix Server
-## Data collect and monitoring settings
-Connect your Zabbix server in your data collect devices!
+## Data collect and monitoring configuration
+
+Zabbix server is the central component for collecting and storing agents data for analysis.
+
+In this documentation, you will be learning to configure Zabbix server, since installation until the creation of hosts and templates. In my exemple, I'll use a FortiGate 100F device. 
+
+Also, an alternative way of handling collected data will be shown. Using Grafana app, we will create completest and didatic dashboards than the avaible in the Zabbix.
+
+Will be teach the installation of Grafana in your server, as well the configuration of the tables and graphs!
 
 ![](https://i.imgur.com/we45ewa.png)
 
+![](https://i.imgur.com/XfK4xsP.png)
 
+![](https://i.imgur.com/U0gGtNQ.png)
