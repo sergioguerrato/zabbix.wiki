@@ -14,7 +14,7 @@
      * [Install PHP/Apache 2.0 (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Installation#install-php) | [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#instalar-php)
      * [Server Network Config. (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Installation#server-ip) | [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#ip-do-servidor)
      * [Server Access (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Installation#access) | [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#acesso)
-     * [Problems (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Installation#problems) | [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#problemas)
+     * [Troubles (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Installation#problems) | [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#problemas)
 3. [Configurations (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Configurations) | (pt-br)
      * [Hosts (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Hosts) | (pt-br)
      * [Templates (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Templates) | (pt-br)
