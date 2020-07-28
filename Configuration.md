@@ -61,3 +61,13 @@ Noting that, to create an `item` you need to set an preseted key, provided by Za
 
 ```
 
+Before finalizing the template, you must go to "Macros" tab and add a macro called `{$SNMP_COMMUNITY}`, it value must be same that the device community name! So in my example, `{$SNMP_COMMUNITY} = fortigate_company_1`
+
+
+![](https://i.imgur.com/aK6jpkz.png)
+
+Now you can finish the template creation hitting `add` button
+
+And finally, time to create our host. To do it, go to `Configurations -> Hosts -> Create Host`
+
+Name your host different of template name. Atrach our FortiGates group on it and by default ip `127.0.0.1` is set for "Agent Interfaces". Remove this ip and in the `INTERFACES SNMP` you must set your device ip with default port 161
