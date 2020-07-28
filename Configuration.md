@@ -29,3 +29,35 @@ The IP Address field means to your Zabbix server IP followed by the server subne
 In my exemple too, I keep default ports
 
 ![](https://i.imgur.com/lMEgCik.png)
+
+Ok! Now your device is prepared to send informations to Zabbix. Next step is prepare Zabbix to receive it!
+
+For that, we access our Zabbix server by browsing server HTTP address. In my case http://10.0.0.21/zabbix
+
+So, the first feature you must create is a Group. As I'm responsible for many FortiGate devices of all our stores, I made a Group called FortiGates and will atrach all Fortinet devices to it.
+To create a Group need go to `Configuration -> Hosts groups`.
+
+Next, we need to create a Template, it will be responsible to link our community device with server. So in this case, I will need to create a template to each device I need to monitoring
+To create a new template go to `Configurations -> Templates -> Create template`
+
+Name your template, set the group FortiGates and if you have a previously created host can set it too.
+
+Now we need to crate the template's `aplications` and `items` to make it works. `Items` are features that will receive from your device and it can be analized or graphed. `Aplications` are kind a group of `items`, sorting it by a common feature.
+For exemple, in my Zabbix server I created a `aplication` called `Fortinet Performance` and atrach it 7 features (`items`), among them, `Current RAM Usage`, `Current CPU Util`, `Used storage space`, among others. Then, you can custom your `items` and `aplications` as you want. 
+
+Noting that, to create an `item` you need to set an preseted key, provided by Zabbix, to make the server "understand" what feature your are requesting. See some exemples I use,
+
+```
+• fortinetCurrentConnections
+• fortinetCurrentCPUUtil
+• fortinetCurrentRAMUtil
+• SysmFirmwareVersion
+• fortinetUpTime
+• fortinetUsedStorage-percent
+• SysmSerialNumber
+• icmpping
+• fortinetTotalStorage
+• fortinetUsedStorage
+
+```
+
