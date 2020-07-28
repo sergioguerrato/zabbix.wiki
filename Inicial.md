@@ -1,0 +1,15 @@
+## Menu de assuntos
+1. [Geral](https://github.com/sergioguerrato/zabbix/wiki/Geral)
+2. [Instalação](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o)
+     * [Download](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#download-do-pacote-do-zabbix)
+     * [Instalar MySQL](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#instalar-banco-de-dados-mysql)
+     * [Instalar Zabbix Server](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#instalar-zabbix-server)
+     * [Criar o Database](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#criar-banco-de-dados-mysql)
+     * [Instalar PHP/Apache 2.0](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#instalar-php)
+     * [Configurar Rede](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#ip-do-servidor)
+     * [Acessos](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#acesso)
+     * [Problemas](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#problemas)
+3. [Configurações](https://github.com/sergioguerrato/zabbix/wiki/Configurations)
+     * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Hosts)
+     * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configurations#Templates)
+ 
