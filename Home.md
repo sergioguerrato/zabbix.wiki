@@ -24,7 +24,5 @@
        * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configuration#hosts) 
      * [Troubles](https://github.com/sergioguerrato/zabbix/wiki/Configuration#troubles)
  
-##### You can also check the documentation in [portuguese](https://github.com/sergioguerrato/zabbix/wiki/Inicial)!
->##### Pode também acessar a documentação em português!
- 
+
  
