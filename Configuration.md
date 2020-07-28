@@ -17,5 +17,15 @@ Inside FortiGate, we need to access `Network -> Interfaces -> Local Network(lan)
 
 ![](https://i.imgur.com/J69ekKu.png)
 
+Then, we need to create a community in `System -> SNMP`
+
+![](https://i.imgur.com/gJzTKCZ.png)
 
 
+To create the community, you need to know that, your community name will be the link with Zabbix server template, and if you set different names, it wouldn't work!
+
+The IP Address field means to your Zabbix server IP followed by the server subnet mask. So in my case, `10.0.0.21 255.255.255.0`
+
+In my exemple too, I keep default ports
+
+![](https://i.imgur.com/lMEgCik.png)
