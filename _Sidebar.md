@@ -1,5 +1,5 @@
 ## Table of contents
-[Home](https://github.com/sergioguerrato/zabbix/wiki)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Inicial)
+[Home(en-us)](https://github.com/sergioguerrato/zabbix/wiki)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Inicial)
 1. [Overview](https://github.com/sergioguerrato/zabbix/wiki/Overview)
 2. [Installation](https://github.com/sergioguerrato/zabbix/wiki/Installation)
      * [Download](https://github.com/sergioguerrato/zabbix/wiki/Installation#download-zabbix-package)
