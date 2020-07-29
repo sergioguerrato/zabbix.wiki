@@ -1,5 +1,5 @@
 ## Table of contents
-> [Home (en-us)](https://github.com/sergioguerrato/zabbix/wiki)         ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎  ‎‎‎‎‎      ‎‎‎‎‎
+> [Home (en-us)](https://github.com/sergioguerrato/zabbix/wiki)         ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎              ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎   ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎  ‎‎‎‎‎      ‎‎‎‎‎
 > [Iniciar (pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Inicial)
   1. [Overview](https://github.com/sergioguerrato/zabbix/wiki/Overview)
   2. [Installation](https://github.com/sergioguerrato/zabbix/wiki/Installation)
