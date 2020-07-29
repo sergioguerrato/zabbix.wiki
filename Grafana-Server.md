@@ -1,6 +1,7 @@
 # Grafana installation and configuration in Zabbix server
 
 ### Access Zabbix via SSH
+Can be by PuTTY or terminal
 
 ### Access tmp
 `$ cd/tmp`
@@ -66,8 +67,16 @@ Hit `Add` and your DataSource will be created!
 
 ## Monitoring
 ### Dashboards
-With all configurations did, we can now create Dashboards. For that, go to menu `Dashboards -> New` (can be imported too, in `Import`).
+With all configurations done, we can now create Dashboards. For that, go to menu `Dashboards -> New` (can be imported too, in `Import`).
 
 See that have many differents types of values visualizations forms and can add more with plugins.
 
-Each panel can be edited by hitting your title and selecting `Edit`. The main setting to bring especifics features and values you want monitoring from zabbix server stays in `Metrics` tab. In there, you must select your datasource created in `Panel data source`
+Each panel can be edited by hitting your title and selecting `Edit`. The main setting to bring especifics features and values you want monitoring from zabbix server stays in `Metrics` tab. In there, you must select your datasource created in `Panel data source`, next set `Group`,`Host`, `Aplication` and `Item` that want monitoring. Now you can see that the panel value has already changed (only if the communication between Zabbix and Grafana really works) so can be customizing the way informations shall be displayed by accessing the other tabs.
+
+![](https://i.imgur.com/97VS6qW.png)
+
+![](https://i.imgur.com/8JOPDRO.png)
+
+
+
+
