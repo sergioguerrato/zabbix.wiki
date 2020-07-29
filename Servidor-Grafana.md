@@ -61,7 +61,6 @@ Por fim, em `Zabbix API Details`, adicione o usuário e senha de acesso ao seu s
 
 Após isso, clique em `Add` e sua Database estará criada!
 
-## Monitoramento
 ### Dashboards
 Com todas as configurações realizadas, podemos agora estar criando dashboards. Para isso iremos no menu, `Dashboards -> New` (pode estar importando uma também em `Dashboards->Import`).
 
