@@ -17,4 +17,13 @@
        * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o#templates)
        * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o#hosts) 
      * [Problemas](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o#problemas)
+  4. [Grafana Server](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana)
+     * [Installation](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana#instala%C3%A7%C3%A3o)
+       * [Download Package](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana#download-do-pacote-grafana)
+       * [Configure Boot](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana#configurar-o-boot-do-grafana)
+       * [Install Plugin](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana#instalar-plugin-grafana-zabbix)
+     * [Configuration](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana#configura%C3%A7%C3%A3o)
+       * [Plugins](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana#plugins)
+       * [DataSources](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana#datasource)
+       * [Dashboards](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana#dashboards)
  
