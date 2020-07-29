@@ -23,7 +23,7 @@
        * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configuration#template)
        * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configuration#hosts) 
      * [Troubles](https://github.com/sergioguerrato/zabbix/wiki/Configuration#troubles)
-4. [Grafana Server](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎ [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana)
+4. [Grafana Server (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎ [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana)
      * [Installation](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#installation)
        * [Download Package](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#download-grafana-package)
        * [Configure Boot](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#configure-grafana-boot)
