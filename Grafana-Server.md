@@ -1,5 +1,5 @@
 # Grafana installation and configuration in Zabbix server
-##Installation
+## Installation
 ### Access Zabbix terminal
 Can be by PuTTY SSH
 
