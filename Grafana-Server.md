@@ -65,7 +65,6 @@ To finish, in Zabbix API Details, set Zabbix server user and password.
 Hit `Add` and your DataSource will be created!
 
 
-## Monitoring
 ### Dashboards
 With all configurations done, we can now create Dashboards. For that, go to menu `Dashboards -> New` (can be imported too, in `Import`).
 
