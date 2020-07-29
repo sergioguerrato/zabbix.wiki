@@ -1,8 +1,8 @@
 ## Table of contents
 > [Home (en-us)](https://github.com/sergioguerrato/zabbix/wiki)         ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎              ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎   ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎  ‎‎‎‎‎      ‎‎‎‎‎
 > [Iniciar (pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Inicial)
- 1. [Overview (en-us)‎‎‎‎‎‎‎‎‎‎‎](https://github.com/sergioguerrato/zabbix/wiki/Overview)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Geral)
- 2. [Installation (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Installation)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o)
+ 1. [Overview‎‎‎‎‎‎‎‎‎‎‎](https://github.com/sergioguerrato/zabbix/wiki/Overview)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Geral)
+ 2. [Installation](https://github.com/sergioguerrato/zabbix/wiki/Installation)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o)
      * [Download](https://github.com/sergioguerrato/zabbix/wiki/Installation#download-zabbix-package)
      * [Install MySQL](https://github.com/sergioguerrato/zabbix/wiki/Installation#install-mysql-database)
      * [Install Zabbix Server](https://github.com/sergioguerrato/zabbix/wiki/Installation#install-zabbix-server)
@@ -11,7 +11,7 @@
      * [Server Network Config.](https://github.com/sergioguerrato/zabbix/wiki/Installation#server-ip)
      * [Server Access](https://github.com/sergioguerrato/zabbix/wiki/Installation#access)
      * [Troubles](https://github.com/sergioguerrato/zabbix/wiki/Installation#troubles)
-  3. [Configurations (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Configuration)‎ [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o)
+  3. [Configurations](https://github.com/sergioguerrato/zabbix/wiki/Configuration)‎ ‎‎ ‎ ‎‎‎‎‎‎    [(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o)
      * [SNMP](https://github.com/sergioguerrato/zabbix/wiki/Configuration#snmp)
      * [FortiGate Configutation](https://github.com/sergioguerrato/zabbix/wiki/Configuration#fortigate-configuration)
      * [Zabbix Configuration](https://github.com/sergioguerrato/zabbix/wiki/Configuration#zabbix-configuration)
@@ -19,7 +19,7 @@
        * [Templates](https://github.com/sergioguerrato/zabbix/wiki/Configuration#template)
        * [Hosts](https://github.com/sergioguerrato/zabbix/wiki/Configuration#hosts) 
      * [Troubles](https://github.com/sergioguerrato/zabbix/wiki/Configuration#troubles)
-  4. [Grafana Server (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server)‎‎ ‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana)
+  4. [Grafana Server](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server)‎‎‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Servidor-Grafana)
      * [Installation](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#installation)
        * [Download Package](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#download-grafana-package)
        * [Configure Boot](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#configure-grafana-boot)
