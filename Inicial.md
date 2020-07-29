@@ -1,6 +1,6 @@
 # Bem-vindo à wiki do servidor Zabbix!
 
-## Cheque a documentação a seguir para instalar e configurar o servidor Zabbix. Qualquer problema pode estar entrando em contato comigo ou mandando mensagens no perfil do GH!
+## Cheque a documentação a seguir para instalar e configurar um servidor Zabbix. Qualquer problema pode estar entrando em contato comigo ou mandando mensagens no perfil do GH!
 
 ## Menu de assuntos
   1. [Geral](https://github.com/sergioguerrato/zabbix/wiki/Geral)
