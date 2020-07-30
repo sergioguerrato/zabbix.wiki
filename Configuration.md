@@ -84,7 +84,7 @@ Then you can hit `add`to create your new host!
 
 With all these settings in place, we can access `Settings -> Hosts` tab and then it should appear that way
 
-![](https://i.imgur.com/Rpt0T4l.png)
+![](https://i.imgur.com/m1Lha3D.png)
 
 ### Troubles
 
