@@ -5,7 +5,7 @@
 * zabbix/
 * 5.0/
 * ubuntu/
-* poo/
+* pool/
 * main/
 * z/
 * zabbix-realease/
