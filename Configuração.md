@@ -85,7 +85,7 @@ Então pode estar clicando em “Adicionar” para criar seu novo host.
 
 Com todas as configurações realizadas, na aba `Configuração -> Hosts`, seu host deve aparecer dessa forma
 
-![](https://i.imgur.com/Rpt0T4l.png)
+![](https://i.imgur.com/m1Lha3D.png)
 
 ### Problemas
 
