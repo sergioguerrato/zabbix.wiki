@@ -17,7 +17,7 @@ No nosso caso, a Fortinet disponibiliza esse recurso em seus aparelhos FortiGate
 
 Dentro do FortiGate, precisamos acessar `Rede -> Interface ->Rede Interna (lan)`, e habilitando o botão `SNMP`
 
-![](https://i.imgur.com/J69ekKu.png)
+![](https://i.imgur.com/fO5Vxl2.png)
 
 Em seguida, precisamos estar ativando o Agente SNMP em `Sistema -> SNMP`, e criando uma nova comunidade.
 
