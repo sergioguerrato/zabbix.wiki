@@ -16,7 +16,7 @@ In the case, the FortiNet company provid this feature in your FortiGates devices
 
 Inside FortiGate, we need to access `Network -> Interfaces -> Local Network(lan)` and enable `SNMP` flag.
 
-![](https://i.imgur.com/J69ekKu.png)
+![](https://i.imgur.com/fO5Vxl2.png)
 
 Then, we need to create a community in `System -> SNMP`
 
