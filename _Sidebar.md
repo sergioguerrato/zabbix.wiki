@@ -29,6 +29,6 @@
        * [DataSources](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#datasources)
        * [Dashboards](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#dashboards)
 
-##### You can also check the documentation in [portuguese](https://github.com/sergioguerrato/zabbix/wiki/Inicial)!
+##### You can also check the documentation in [portuguese](https://github.com/sergioguerrato/zabbix/wiki/Iniciar)!
 >##### Pode também acessar a documentação em português!
  
