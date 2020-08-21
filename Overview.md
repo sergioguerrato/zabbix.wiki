@@ -15,4 +15,8 @@ Will be teach the installation of Grafana in your server, as well the configurat
 
 ![](https://i.imgur.com/U0gGtNQ.png)
 
+![](https://i.imgur.com/QyYUXfL.png)
+
+![](https://i.imgur.com/yzIPEIU.png)
+
 `source: https://www.zabbix.com/documentation/3.0/manual/introduction/overview`
