@@ -8,8 +8,12 @@ De forma complementar, utilizaremos uma forma alternativa para o tratamento dos 
 
 Será ensinado desde a installação da Grafana em seu servidor até a configuração das tabelas e gráficos!
 
-![](https://i.imgur.com/we45ewa.png)
+![](https://i.imgur.com/yzIPEIU.png)
+
+![](https://i.imgur.com/U0XGLFz.png)
 
 ![](https://i.imgur.com/XfK4xsP.png)
 
 ![](https://i.imgur.com/U0gGtNQ.png)
+
+![](https://i.imgur.com/we45ewa.png)
