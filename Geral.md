@@ -10,7 +10,7 @@ Será ensinado desde a installação da Grafana em seu servidor até a configura
 
 ![](https://i.imgur.com/yzIPEIU.png)
 
-![](https://i.imgur.com/U0XGLFz.png)
+![](https://i.imgur.com/muUWQ2D.png)
 
 ![](https://i.imgur.com/XfK4xsP.png)
 
