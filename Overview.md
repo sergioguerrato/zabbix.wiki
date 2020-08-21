@@ -11,7 +11,7 @@ Will be teach the installation of Grafana in your server, as well the configurat
 
 ![](https://i.imgur.com/yzIPEIU.png)
 
-![](https://i.imgur.com/U0XGLFz.png)
+![](https://i.imgur.com/muUWQ2D.png)
 
 ![](https://i.imgur.com/XfK4xsP.png)
 
