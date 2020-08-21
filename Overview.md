@@ -9,14 +9,17 @@ Also, an alternative way of handling collected data will be shown. Using Grafana
 
 Will be teach the installation of Grafana in your server, as well the configuration of the tables and graphs!
 
-![](https://i.imgur.com/we45ewa.png)
+![](https://i.imgur.com/yzIPEIU.png)
+
+![](https://i.imgur.com/U0XGLFz.png)
 
 ![](https://i.imgur.com/XfK4xsP.png)
 
 ![](https://i.imgur.com/U0gGtNQ.png)
 
-![](https://i.imgur.com/QyYUXfL.png)
+![](https://i.imgur.com/we45ewa.png)
 
-![](https://i.imgur.com/yzIPEIU.png)
+
+
 
 `source: https://www.zabbix.com/documentation/3.0/manual/introduction/overview`
