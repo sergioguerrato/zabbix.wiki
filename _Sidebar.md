@@ -2,6 +2,7 @@
 > [Home (en-us)](https://github.com/sergioguerrato/zabbix/wiki)         ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎              ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎   ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎      ‎‎‎‎‎  ‎‎‎‎‎      ‎‎‎‎‎
 > [Iniciar (pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Iniciar)
  1. [Overview‎‎‎‎‎‎‎‎‎‎‎](https://github.com/sergioguerrato/zabbix/wiki/Overview)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Geral)
+ 1.1 [Updated Overview](https://github.com/sergioguerrato/zabbix/wiki/Overview)
  2. [Installation](https://github.com/sergioguerrato/zabbix/wiki/Installation)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o)
      * [Download](https://github.com/sergioguerrato/zabbix/wiki/Installation#download-zabbix-package)
      * [Install MySQL](https://github.com/sergioguerrato/zabbix/wiki/Installation#install-mysql-database)
