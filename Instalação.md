@@ -141,11 +141,24 @@ Em nosso exemplo ficamos então
 Depois de terminar as configurações, seu Servidor Zabbix está pronto. Pode estar logando novamente agora, para realizar as configurações dos hosts e templates!
 
 ### Problemas
-Caso tenha problemas para fazer o zabbix server rodar, pode estar verificando se todas as informações foram preenchidas corretamente executando o comando
+Zabbix-server is not running:
 
-`$ vim /etc/zabbix/zabbix_server.conf`
+Normalmente, dados incorretos no arquivo de configuração do Zabbix e no banco de dados resultam no erro "Zabbix-server is not running".
+Para esclarecer, se houver alguma diferença nos parâmetros do banco de dados em /etc/zabbix/web/zabbix.conf.php e /etc/zabbix/zabbix_server.conf ou alteração em qualquer um dos valores na configuração resultará neste erro.
 
-Pode também checar os logs em
+Para corrigir, você precisa verificar se todas as informações de rede do servidor e informações do banco de dados estão atualizadas nos arquivos `/etc/zabbix/web/zabbix.conf.php` e `/etc/zabbix/zabbix_server.conf`
+
+
+`ZBX_SERVER = '**your zabbix ip address or name**';`
+
+`ZBX_SERVER_PORT = '10051';`
+
+`ZBX_SERVER_NAME = '**your zabbix hostname**'; `
+
+
+![image](https://user-images.githubusercontent.com/65548365/202463260-408b2970-782c-4985-85ec-8573993050a3.png)
+
+Você também pode checar os logs:
 
 `$ tail –f /var/log/zabbix/zabbix-server.log`
 
