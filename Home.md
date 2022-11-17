@@ -16,6 +16,7 @@
      * [Server Network Config.](https://github.com/sergioguerrato/zabbix/wiki/Installation#server-ip)
      * [Server Access](https://github.com/sergioguerrato/zabbix/wiki/Installation#access)
      * [Troubles](https://github.com/sergioguerrato/zabbix/wiki/Installation#troubles)
+     * [MYSQL ERROR](https://github.com/sergioguerrato/zabbix/wiki/MySQL-ERROR)
 3. [Configurations (en-us)](https://github.com/sergioguerrato/zabbix/wiki/Configuration)‎‎ ‎ ‎‎‎‎‎‎    ‎‎‎‎‎[(pt-br)](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o)
      * [SNMP](https://github.com/sergioguerrato/zabbix/wiki/Configuration#snmp)
      * [FortiGate Configutation](https://github.com/sergioguerrato/zabbix/wiki/Configuration#fortigate-configuration)
@@ -33,6 +34,5 @@
        * [Plugins](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#plugins)
        * [DataSources](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#datasources)
        * [Dashboards](https://github.com/sergioguerrato/zabbix/wiki/Grafana-Server#dashboards)
- 
 
  
