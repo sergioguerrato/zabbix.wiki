@@ -13,6 +13,7 @@
      * [Configurar Rede](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#ip-do-servidor)
      * [Acessos](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#acesso)
      * [Problemas](https://github.com/sergioguerrato/zabbix/wiki/Instala%C3%A7%C3%A3o#problemas)
+     * [MYSQL Erro](https://github.com/sergioguerrato/zabbix/wiki/Erro-MySQL)
   3. [Configurações](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o)
      * [SNMP](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o#snmp)
      * [Configuração do FortiGate](https://github.com/sergioguerrato/zabbix/wiki/Configura%C3%A7%C3%A3o#configura%C3%A7%C3%A3o-do-fortigate)
