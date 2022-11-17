@@ -25,6 +25,7 @@ Refresh your apt package cache to make the new software packages available
 Install MySQL by executing:
 
 `sudo apt-get update`
+
 `sudo apt-get install mysql-server mysql-client`
 
 Check mysql status:
