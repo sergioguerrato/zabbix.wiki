@@ -137,13 +137,6 @@ In my database exemple, it was
 After the settings was finished, your Zabbix Server is ready and you can login again to make the host and templates configurations!
 
 ### Troubles
-If server have troubles to run, check if all settings are correct, using the command
-
-`$ vim /etc/zabbix/zabbix_server.conf`
-
-You can also check server logs
-
-`$ tail –f /var/log/zabbix/zabbix-server.log`
 
 Zabbix-server is not running:
 Usually, incorrect data in the Zabbix configuration file and database results in the Zabbix server is not running error.
@@ -156,3 +149,7 @@ ZBX_SERVER_PORT = '10051';
 ZBX_SERVER_NAME = '**your zabbix hostname**'; `
 
 ![image](https://user-images.githubusercontent.com/65548365/202463260-408b2970-782c-4985-85ec-8573993050a3.png)
+
+You can also check server logs
+
+`$ tail –f /var/log/zabbix/zabbix-server.log`
