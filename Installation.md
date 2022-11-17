@@ -139,6 +139,7 @@ After the settings was finished, your Zabbix Server is ready and you can login a
 ### Troubles
 
 Zabbix-server is not running:
+
 Usually, incorrect data in the Zabbix configuration file and database results in the Zabbix server is not running error.
 To clarify, if there is any difference in database parameters in /etc/zabbix/web/zabbix.conf.php and /etc/zabbix/zabbix_server.conf or change in any of the values in configuration result in this error.
 
