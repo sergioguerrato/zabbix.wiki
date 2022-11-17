@@ -8,7 +8,7 @@ To fix it we need to:
 
 Firstly, we will remove all preceding mysql installed on the host.
 
-<sudo apt-get --purge autoremove "^mysql.*">
+`sudo apt-get --purge autoremove "^mysql.*"` 
 
 Dowload the stable package mysql-apt-config_0.8.15-1_all.deb from
 
