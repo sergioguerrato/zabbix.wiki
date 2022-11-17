@@ -146,7 +146,9 @@ To clarify, if there is any difference in database parameters in /etc/zabbix/web
 To fix, you need to check if all your server network info and database info are updated in both files `/etc/zabbix/web/zabbix.conf.php` and `/etc/zabbix/zabbix_server.conf`
 
 `ZBX_SERVER = '**your zabbix ip address or name**';`
+
 `ZBX_SERVER_PORT = '10051';`
+
 `ZBX_SERVER_NAME = '**your zabbix hostname**'; `
 
 ![image](https://user-images.githubusercontent.com/65548365/202463260-408b2970-782c-4985-85ec-8573993050a3.png)
